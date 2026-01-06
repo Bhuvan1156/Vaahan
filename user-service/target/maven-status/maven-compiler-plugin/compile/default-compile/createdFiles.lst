@@ -1,0 +1,5 @@
+com\vahaan\user\controller\DocumentGenerationController.class
+com\vahaan\user\service\DocumentGenerationService.class
+com\vahaan\user\service\DocumentService.class
+com\vahaan\user\controller\UserController.class
+com\vahaan\user\UserServiceApplication.class

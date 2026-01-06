@@ -1,0 +1,3 @@
+com\vahaan\compliance\controller\ComplianceController.class
+com\vahaan\compliance\ComplianceServiceApplication.class
+com\vahaan\compliance\service\VahanIntegrationService.class

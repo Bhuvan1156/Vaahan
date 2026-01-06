@@ -1,0 +1,14 @@
+com\vahaan\common\dto\TaxCalculationRequestDTO.class
+com\vahaan\common\dto\VehicleDTO$VehicleDTOBuilder.class
+com\vahaan\common\dto\GstCalculationResponseDTO.class
+com\vahaan\common\dto\TaxCalculationRequestDTO$TaxCalculationRequestDTOBuilder.class
+com\vahaan\common\dto\SubscriptionSwitchRequestDTO.class
+com\vahaan\common\dto\RegistrationRequestDTO.class
+com\vahaan\common\dto\GstCalculationRequestDTO.class
+com\vahaan\common\dto\GstCalculationResponseDTO$GstCalculationResponseDTOBuilder.class
+com\vahaan\common\dto\RegistrationRequestDTO$RegistrationRequestDTOBuilder.class
+com\vahaan\common\dto\SubscriptionSwitchRequestDTO$SubscriptionSwitchRequestDTOBuilder.class
+com\vahaan\common\dto\GstCalculationRequestDTO$GstCalculationRequestDTOBuilder.class
+com\vahaan\common\dto\VehicleDTO.class
+com\vahaan\common\dto\TaxResponseDTO.class
+com\vahaan\common\dto\TaxResponseDTO$TaxResponseDTOBuilder.class
